@@ -6,7 +6,7 @@ To use this feature visit a "website" with the following address structure:
 In a future release you will be able to use a webpage to submit this information to the 
 
 The message content will follow the following structure:
-> [variableName]**=**[variableValue]**&**... <
+> [variableName]=[variableValue]&... <
 
 The code will separate the variable name/value sets with & and separate the name from the value with =.
 
