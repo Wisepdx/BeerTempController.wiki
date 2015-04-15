@@ -1,7 +1,7 @@
 To upload new data points you will utilized the Mailbox feature of the Yun.
 
 To use this feature visit a "website" with the following address structure:
-_[arduino location]_**/mailbox/**_[message content]_
+> [arduinoLocation]/mailbox/[message content]
 
 In a future release you will be able to use a webpage to submit this information to the 
 
